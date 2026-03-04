@@ -1,0 +1,16 @@
+{
+  "name": "@netbasis/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@netbasis/core": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.3",
+    "tsx": "^4.7.0",
+    "typescript": "^5.0.0"
+  }
+}
